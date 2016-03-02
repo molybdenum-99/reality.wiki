@@ -1,7 +1,7 @@
-Welcome to the reality wiki!
+**Sorry, the Wiki is undewritten and outdated as of now. Pleaser refer
+to [README](https://github.com/molybdenum-99/reality) and wait until
+we'll have time to do some cleanup here...***
 
-**NB:** Work in progress! This is rather declaration of intentions than
-real-life examples. But they would be real in a week or so!
 
 **Reality** provides you with easy access to knowledge about world, taken
 from Wikipedia, Wikidata, OpenStreetMap and (in the future) many other
