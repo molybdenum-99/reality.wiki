@@ -65,4 +65,4 @@ That's kinda weird thing of Wikipedia data ("Countries by continents" and
 "List of continents" pages seems to be vague of "continent" and "part of
 world" concepts).
 
-**Next**: helper classes and value objects.
+**Next**: [[simple helper value objects|Value objects]].
