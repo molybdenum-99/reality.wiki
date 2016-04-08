@@ -33,4 +33,4 @@ ar.economy.inflation
 For more extensive data usage, you should use `Reality#configure` with
 your own config (see `config/demo.yml` for sample of this).
 
-Note that `reality` and `really` binaries are configured with `:demo` by default.
+Note that `reality` binary is configured with `:demo` by default.
