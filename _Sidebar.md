@@ -15,7 +15,8 @@
   * [[Quirks and edge cases]]
 * **Advanced topics**
   * [[How it works]]
-  * [[Development]]
-  * [[Future plans]]
+  * [[Contributing]]
+  * [[Reality in your language]]
+  * [[Roadmap]]
 * [[Molybdenum?..|Molybdenum]]
 
