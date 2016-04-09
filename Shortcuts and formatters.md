@@ -1,5 +1,5 @@
 There are several things that are not required by `require "reality"` (but
-are included in interactive console).
+are included in [[interactive console|Interactive console]]).
 
 ## Pretty inspect
 
