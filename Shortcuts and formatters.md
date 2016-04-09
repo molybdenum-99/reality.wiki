@@ -1,7 +1,9 @@
 There are several things that are not required by `require "reality"` (but
 are included in interactive console).
 
-**Pretty inspect**: `require "reality/pretty_inspect"` redefines `#inspect`
+## Pretty inspect
+
+`require "reality/pretty_inspect"` redefines `#inspect`
 method for some Ruby core classes, which are heavily utilized by reality, and
 their default `#inspect` is not that pretty. For example:
 
@@ -25,7 +27,9 @@ Reality::Entity('Buenos Aires').population / Reality::Entity('London').populatio
 # ↑ it's still the same Rational, but with less precise/more readable output
 ```
 
-**Shortcuts**: `require "reality/shortcuts"` provides you with pretty
+## Shortcuts
+
+`require "reality/shortcuts"` provides you with pretty
 concise syntax:
 
 ```ruby
@@ -36,7 +40,9 @@ E('Yukihiro Matsumoto')
 L('Argentine', 'Bolivia', 'Chile')
 ```
 
-Also, you could do `include Reality::Methods` (instead of `include Reality`)
+## Include only methods
+
+You could do `include Reality::Methods` (instead of `include Reality`)
 in your code to not pollute your namespace with anything except `Entity`
 and `List` methods (`E` and `L` is also in this namespace after you
 have required "reality/shortcuts").
