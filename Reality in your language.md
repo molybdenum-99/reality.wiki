@@ -49,7 +49,7 @@ page.infobox
 
 That's because there are separate template definitions for each wiki,
 and only for English wikipedia they are
-[defined](https://github.com/molybdenum-99/infoboxer/blob/master/lib/infoboxer/definitions/en.wikipedia.org.rb)
+[defined](https://github.com/molybdenum-99/infoboxer/blob/master/lib/infoboxer/definitions/en.wikipedia.org.rb).
 
 So, if you want to have Reality in your language, you'll need to start
 from grasping Wikipedia templates and defining most popular of them.

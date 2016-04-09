@@ -43,26 +43,7 @@ Reality.continents
 # => #<Reality::List[Asia?, Africa?, North America?, South America?, Antarctica?, Europe?, Australia (continent)?]>
 ```
 
-Though, there is one funny quirk with latter (still thinking of it):
-
-```ruby
-Reality.continents.last
-# => #<Reality::Entity(Australia (continent)):continent>
-Reality.continents.last.countries
-# => #<Reality::List[]>
-# ????
-# Let's see...
-a = Reality::Entity('Australia')
-# => #<Reality::Entity(Australia):country>
-a.continent
-# => #<Reality::Entity?(Oceania)>
-# Hmmmm....
-a.continent.countries
-# => #<Reality::List[Australia?, Fiji?, Kiribati?, Marshall Islands?, Federated States of Micronesia?, Nauru?, New Zealand?, Palau?, Papua New Guinea?, Samoa?, Solomon Islands?, Tonga?, Tuvalu?, Vanuatu?]>
-```
-
-That's kinda weird thing of Wikipedia data ("Countries by continents" and
-"List of continents" pages seems to be vague of "continent" and "part of
-world" concepts).
+Though, there is one [[funny quirk|Quirks and edge cases]] with latter
+(still thinking of it).
 
 **Next**: [[simple helper value objects|Value objects]].
