@@ -15,6 +15,7 @@
   * [[Quirks and edge cases]]
 * **Advanced topics**
   * [[How it works]]
+  * [[Entity internals]]
   * [[Contributing]]
   * [[Reality in your language]]
   * [[Roadmap]]
