@@ -50,9 +50,12 @@ argentina.capital.coord.direction_to(argentina.highest_point.coord)
 **NB**: [geokit](https://github.com/geokit/geokit) already somehow
 utilized inside.
 
+Some of [[external services]] are mashed in `Coord` object and make
+it even more useful.
+
 #### Reality::TZOffset
 
-Wrapper around timezone offset (in hours in minutes). Useful when only
+Wrapper around timezone offset (in hours and minutes). Useful when only
 numeric value of offset is known (no timezone name).
 
 ```ruby

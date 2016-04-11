@@ -1,21 +1,21 @@
 Let's look closer at this part:
 
 ```ruby
-ar.neighbours
+argentina.neighbours
 # => #<Reality::List[Uruguay?, Brazil?, Chile?, Paraguay?, Bolivia?]>
 ```
 
 `Reality::List` is just array of entities, with some useful differences.
 For example, it provides more concise output (compare with
-`ar.neighbours.to_a` on your own). It also provides ability to batch-load
+`argentina.neighbours.to_a` on your own). It also provides ability to batch-load
 all entities in list:
 
 ```ruby
 # instead of:
-# ar.neighbours.each(&:load!)
+# argentina.neighbours.each(&:load!)
 # ...which will be 5 separate requests to Wikipedia and 5 to Wikidata
 # ...you can write:
-ar.neighbours.load!
+argentina.neighbours.load!
 # ...which is 1 request to Wikipedia API and 1 to Wikidata
 ```
 
@@ -23,7 +23,7 @@ And last, for list of loaded entities, it provides pretty `#describe`
 method to quickly look inside:
 
 ```ruby
-ar.neighbours.describe
+argentina.neighbours.describe
 # -------------------------
 # #<Reality::List(5 items)>
 # -------------------------
