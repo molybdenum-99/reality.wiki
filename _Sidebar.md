@@ -11,7 +11,6 @@
   * [[Shortcuts and formatters]]
   * [[Command-line usage]]
   * [[Interactive console]]
-  * [[Effective data loading]]
   * [[Quirks and edge cases]]
 * **Advanced topics**
   * [[How it works]]
