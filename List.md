@@ -29,6 +29,8 @@ argentina.neighbours.first(2).load!
 # => #<Reality::List[Uruguay, Brazil]>
 
 # or even:
+argentina.neighbours.load!.map(&:capital)
+# => #<Reality::List[Montevideo?, Brasília?, Santiago?, Asunción?, La Paz?]>
 argentina.neighbours.load!.map(&:capital).load!
 # => #<Reality::List[Montevideo, Brasília, Santiago, Asunción, La Paz]>
 argentina.neighbours.map(&:capital).all?(&:loaded?)
