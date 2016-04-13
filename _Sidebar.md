@@ -16,7 +16,7 @@
   * [[How it works]]
   * [[Entity internals]]
   * [[Contributing]]
-  * [[Reality in your language]]
+    * [[Reality in your language]]
   * [[Roadmap]]
 * [[Molybdenum?..|Molybdenum]]
 
