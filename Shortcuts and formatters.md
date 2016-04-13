@@ -69,6 +69,10 @@ Argentina
 BuenosAires # several words can be in CamelCase, or separated with _
 # => #<Reality::Entity(Buenos Aires):city>
 
+# Handy in complicated statements:
+Argentina.capital.coord.distance_to(Iceland.capital)
+# => #<Reality::Measure(11,447 km)>
+
 ThisIsNonExisting # fallback to default behavior
 # NameError: uninitialized constant Reality::Names::ThisIsNonExisting
 ```
