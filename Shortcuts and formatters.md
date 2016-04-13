@@ -47,30 +47,35 @@ in your code to not pollute your namespace with anything except `Entity`
 and `List` methods (`E` and `L` is also in this namespace after you
 have required "reality/shortcuts").
 
-## `reality/meth.rb`
+## `Reality::Names` module
 
-There's one experimental part of current release, which is NOT `require`d
-by default (even in interactive console), called `reality/meth`:
+This highly experimental module in current release allows you to work
+with reality entities as Ruby constants. It is **not included** by
+default even in interactive console.
 
-```ruby
-require 'reality/meth'
-
-p Ukraine
-# => #<Reality::Entity(Ukraine)>
-```
-
-Wait, what?..
-
-It just _redefines_ `Object::const_missing`, and now every unknown
-uppercase word is translated into call to `Reality::Entity('This word')`.
-
-Of course, it is _not_ a good approach for demos or teaching Ruby, yet
-in your own experiments, you may find it useful for lesser typing:
+It can be used like this:
 
 ```ruby
-BuenosAires.coord.distance_to(Kharkiv)
-# => 
+# On itself:
+Reality::Names::Argentina
+# => #<Reality::Entity(Argentina):country>
+
+# Or being included anywhere:
+include Reality::Names
+
+Argentina
+# => #<Reality::Entity(Argentina):country>
+
+BuenosAires # several words can be in CamelCase, or separated with _
+# => #<Reality::Entity(Buenos Aires):city>
+
+ThisIsNonExisting # fallback to default behavior
+# NameError: uninitialized constant Reality::Names::ThisIsNonExisting
 ```
 
-(Note the naming of this experimental file: it is intentional. In reality,
-using meth may be a big fun... and a big harm!)
+Of course, redefining `const_missing` (which `Reality::Names` do) is
+a questionable practice, but it can help in two cases:
+* for creating data navigation environments and demos, with emphasizing
+  "all data is Ruby object" approach;
+* for your own home scripting/experimenting, when you just want to type
+  as less as possible :)
