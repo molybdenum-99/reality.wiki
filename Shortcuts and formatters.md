@@ -46,3 +46,31 @@ You could do `include Reality::Methods` (instead of `include Reality`)
 in your code to not pollute your namespace with anything except `Entity`
 and `List` methods (`E` and `L` is also in this namespace after you
 have required "reality/shortcuts").
+
+## `reality/meth.rb`
+
+There's one experimental part of current release, which is NOT `require`d
+by default (even in interactive console), called `reality/meth`:
+
+```ruby
+require 'reality/meth'
+
+p Ukraine
+# => #<Reality::Entity(Ukraine)>
+```
+
+Wait, what?..
+
+It just _redefines_ `Object::const_missing`, and now every unknown
+uppercase word is translated into call to `Reality::Entity('This word')`.
+
+Of course, it is _not_ a good approach for demos or teaching Ruby, yet
+in your own experiments, you may find it useful for lesser typing:
+
+```ruby
+BuenosAires.coord.distance_to(Kharkiv)
+# => 
+```
+
+(Note the naming of this experimental file: it is intentional. In reality,
+using meth may be a big fun... and a big harm!)
