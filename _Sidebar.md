@@ -18,5 +18,6 @@
   * [[Contributing]]
     * [[Reality in your language]]
   * [[Roadmap]]
+  * [[Data licensing]]
 * [[Molybdenum?..|Molybdenum]]
 
