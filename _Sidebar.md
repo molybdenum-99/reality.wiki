@@ -1,5 +1,5 @@
 * [[Intro|Home]]
-* [[Showcase]]
+* [[Applications]]
 * [[Links and mentions]]
 * **Tutorial**:
   * [[Getting started]]
